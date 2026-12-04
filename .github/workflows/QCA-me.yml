@@ -41,7 +41,7 @@ jobs:
         BRANCH: [owrt]
 
     #调用公用编译核心WRT-CORE.yml
-    uses: ./.github/workflows/WRT-CORE.yml
+    uses: ./.github/workflows/WRT-CORE-me.yml
     with:
       #编译配置
       WRT_CONFIG: ${{matrix.CONFIG}}
